@@ -32,7 +32,7 @@ console.log(events)
     <main>
       <header>
         <div>
-          <p className="eyebrow">Mission control / local simulation</p>
+          <p className="eyebrow">Mission control</p>
           <h1>Satellite Communications Gateway</h1>
         </div>
       </header>
